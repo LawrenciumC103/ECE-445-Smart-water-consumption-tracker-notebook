@@ -1,1 +1,1 @@
-
+Completed soldering assignment and proposal document. looked up specific parts (e.g. decided on 4 half-bridge load cells instead of 4 individual full-bridge for better combination such that they all feed into the same hx711 amplifier instead of requiring 4 standalones, thereby simplifying pcb design). looked through parts for ordering
