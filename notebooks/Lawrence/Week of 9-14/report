@@ -1,1 +1,6 @@
-Completed soldering assignment and proposal document. looked up specific parts (e.g. decided on 4 half-bridge load cells instead of 4 individual full-bridge for better combination such that they all feed into the same hx711 amplifier instead of requiring 4 standalones, thereby simplifying pcb design). looked through parts for ordering
+9-14-26
+Objectives: finish soldering, draft proposal documentation, start looking for parts.
+What's done:
+Completed soldering assignment and proposal document. 
+Looked up and decided on specific parts (e.g. decided on 4 half-bridge load cells instead of 4 individual full-bridge for better combination, such that they all feed into the same hx711 amplifier instead of requiring 4 separate standalones, thereby simplifying breadboard layout and pcb design). 
+examined through various catalog's available parts and noted parts for ordering
