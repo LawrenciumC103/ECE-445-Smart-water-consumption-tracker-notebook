@@ -1,3 +1,6 @@
 9-28-26
-objective:
-accomplishments:
+objective: attend pcb review, understand and solve Design Rules Check warnings, submit esp-32 pseudo-devboard central pcb for printing. designed central board .sch and .pcb with esp32-wroom-1 core, 
+3.3v power rail, and two rows of GPIO for likely I2C connection to load cells (in the form of HX711 output), accelerometers, OLED display. 3.3v Rail will be driven by separate power pcb so
+no additional protection on this board. finish design document. 
+accomplishments: submitted main mcu pcb board for printing. drafted, refined, and submitted design document with new parts (for example, load cell combinator board and integrated accelerometer
+disallowed, so probed separate components), updated deadlines, and more clear milestones and verification requirements. 
