@@ -1,3 +1,6 @@
 date: 10/5/2026
-objectives:
-accomplishments:
+objectives: present at design review, submit 2nd round pcb orderings, gather parts from various sources
+accomplishments: listed and submitted parts ordering on my.ece and through TA ordering form. tracked down components from self service inventories. 
+Modified esp32 board pcb layout to add power protection switch for handling power inputs from the power PCB and programming USB-C simultaneously. Submitted to round 2
+Also obtained and started programming ESP32-S3-WROOM devboard for breadboard demo. Worked on stable logic, median filter, and linear regression for calibration
+with sample HX711 inputs at 10 bit/s sampling rate and 128 gain. 
