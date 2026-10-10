@@ -25,3 +25,4 @@ Evidence:
 - Figure 3 (attached): initial Onshape assembly of the fixed base, two supports, guide ring, and floating platform. This is a draft CAD design
 - Listing 1 (attached): `BoardConfig.h`, identifying GPIO, polling interval, initial thresholds, and disabled peripheral flags.
 - Listing 2 (attached): `DrinkLogic.h/.cpp`, identifying `StableWindow::add` for filtering/settling and `Tracker::accept` for baseline, removal, and refill decisions.
+- Updated .sch and .pcb files for main esp32-s3 mcu pcb board, adding power protecting switch between usb-c input and chip. 
