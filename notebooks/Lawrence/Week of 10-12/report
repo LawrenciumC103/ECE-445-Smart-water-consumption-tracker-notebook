@@ -1,1 +1,40 @@
-date: 
+## Week of October 12, 2026 — enclosure print preparation and firmware integration
+
+Draft prepared October 10, 2026. The October 12 work sessions and October 14 demonstration have not occurred at the time of this draft; results below are identified as planned or pending.
+
+Date: Week beginning October 12, 2026
+
+Objectives: Bring the revised cup-base CAD into Bambu Studio as three flat print jobs, inspect how the parts and temporary supports will print, continue firmware beyond the event classifier, and prepare a short ESP32-S3 software/CAD demonstration for the breadboard demo scheduled October 14 at 12:30 p.m.
+
+Design record carried into this week:
+
+- The first Onshape assembly exposed a tradeoff between a separate, pinned lower post and a one-piece base with integral uprights. We selected integral lower supports to remove two lower joints from the load-bearing structure. The upper ring remains removable: the post centers stay 144 mm apart at x = −72 and +72 mm, its 19 × 25 mm passages fit over the 18 × 24 mm uprights with 0.5 mm nominal clearance per side, and two upper 3/16-inch pins retain the ring. The upper pin-hole center was raised 9 mm above the ring top to leave approximately 6.45 mm of post material above the 5.1 mm bore and approximately 6.45 mm between the bore and ring. This change did not require moving the ring passages.
+- The lower support root was revised after the early model showed a small inward ledge. Its taper now begins on the same rounded 26 × 34 mm outline as the lower tab and ends on the rounded 18 × 24 mm upright outline. This removes the hanging lip while retaining a wider base for the tall supports. Around each ring passage, the local rounded reinforcement leaves at least 6.5 mm radially and 7 mm tangentially. These dimensions come from CAD, not a completed strength test.
+- Four 28 mm load-cell seats remain centered at (±45, ±45) mm on the 140 × 140 mm load deck. The 128 × 128 mm floating platform has a 6 mm plate and 7 mm perimeter rim; side reliefs keep it away from the uprights. The three radial slider positions retain bottle diameters across the intended roughly 60–100 mm range. Three copies each of 15.6, 15.8, and 16.0 mm slider mating widths are laid out for fit comparison. The modeled ring center is 133 mm above the bottle seat with an assumed 5 mm installed cell stack; actual cell height and unloaded clearance must be measured after delivery.
+- The base includes a side-open 114 × 114 × 20 mm underside space, with 13 mm side/back walls, a 10 mm roof, and an 8 mm floor. Enlarging the opening and rounding the external corners reduced the blocky appearance without thinning the upper load deck. The roof spans too far to bridge cleanly without temporary slicer support; support removal through the 20 mm opening is therefore a print-planning issue. The model does not establish material mass, stiffness, or 3 kg capacity.
+
+Print preparation planned for this week: Three flat STL exports are ready for separate Bambu Studio jobs on the X1 Carbon 0.4 mm nozzle: (1) floating platform, (2) ring plus nine fit sliders, and (3) integral base/supports. Figures 4–6 will record their respective plate views. At drafting time, slicer settings, estimated time/material, support-removal outcome, pin fit, and physical platform clearance are pending.
+
+Firmware module 1 — MassInput.h/.cpp: This module provides one raw-count interface to either generated HX711-like counts or the eventual digital HX711 connection on GPIO4/5. The real interface waits for DOUT-ready data and reads a signed 24-bit code; its 25th clock pulse selects channel A at gain 128 for the next conversion. Calibration captures at least 40 valid counts over five seconds for an unloaded tare and for each known load, using each capture's median. It can collect up to 12 loaded points and fit a signed slope through the measured tare; a negative slope is valid if bridge polarity is reversed. The fitted live tare/slope are stored in ESP32 nonvolatile Preferences storage. Cancel, undo, and reset paths prevent a mistyped or incomplete capture from silently becoming a valid calibration.
+
+The fitted slope is computed as: slope (counts/g) = sum of [reference mass_i (g) × (raw count_i − tare count)] divided by sum of [reference mass_i (g)^2]. Estimated mass (g) = (new raw count − tare count) / slope (counts/g). More calibration points reduce random fit variation but do not eliminate load-position bias.
+
+A software-only check can run on the ESP32 without the load cells: choose simulated mode, capture a zero point and several generated known masses, run the fit, and compare the fitted slope with the synthetic model. The separate deterministic test supplies four invented count/mass pairs and checks that the fitted slope is near 129 counts/g. The model value and test residual are not measured load-cell sensitivity. A later physical test will record an empty-platform tare, several dry reference masses at the center, and independent masses at different positions; it will compare fitted and held-out errors.
+
+Firmware module 2 — UserInterface.h/.cpp: This module owns the planned 128 × 64 SSD1306 OLED frame, three active-low offboard buttons, a daily goal, and a reminder interval. Each redraw clears the whole buffer, then places the removed estimate, goal, interval/countdown, progress bar, and one status message in fixed pixel regions to prevent overlap. A single priority order chooses the status message, including reset confirmation and missing-HX warnings. Display updates are limited to about one per second, leaving time for the nominal 10 Hz mass sampling path.
+
+The button code debounces transitions for 30 ms. A short press of button 1 changes the selected page or acknowledges a due reminder; buttons 2 and 3 adjust the selected goal or interval. Holding button 1 for two seconds arms a reset that requires button 3 within ten seconds. The 200 mL goal steps and 10-minute interval steps are range-checked and stored in Preferences when changed. With the OLED and buttons unavailable, serial commands such as goal 2200, interval 40, and status can exercise the same settings and persistence after reboot. The actual screen layout, button polarity, I²C address 0x3C, and redraw behavior remain hardware tests when those boards arrive.
+
+Code origin and scope: These C++ modules were developed with AI drafting assistance and reviewed against the project's pin map and intended behavior. Modeled raw counts and serial settings can execute on the ESP32-S3 development board, but they cannot verify a missing HX711, OLED, button board, or assembled load path. The code files are the associated listings; serial output from this week's runs is pending.
+
+Procurement and connection planning: The component requests were submitted through my.ece. As of this October 10 draft, the load cells, other ordered peripherals, and first custom PCBs have not arrived. The working pinout maps controller GPIO4/5 to HX711 DOUT/SCK, GPIO8/9 to I²C SDA/SCL, and GPIO15/16/17 to the three active-low buttons. Connector pin numbers, 3.3 V, and common ground are being added to the drawing for a later continuity check.
+
+October 14, 12:30 p.m. breadboard demo — scheduled record:
+
+- Intended demonstration: show the three flat CAD print layouts and the assembled view; upload the firmware to the working ESP32-S3 development board; run the deterministic test command and a short scripted demo in simulated mode. The scripted scenario uses a 2000 g baseline, a lift and unchanged return, a 100 g modeled removal, and a refill. Only the removal should increase the estimated total. Serial output and the exact sketch commit will identify what ran on the MCU.
+- Expected scope: the code exercises its actual filter, classifier, and calibration paths with generated inputs. The CAD shows intended assembly and print arrangement. Neither demonstration is a physical accuracy, OLED, or custom-PCB validation while components remain absent.
+- Observed demonstration, questions, and feedback: pending the October 14 session.
+
+TA meeting notes: None this week.
+
+Evidence associated with this draft: 3 figures of Bambu Studio plate views when produced. Current MassInput.h/.cpp and UserInterface.h/.cpp, annotated above by function and test scope.
