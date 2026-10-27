@@ -73,12 +73,6 @@ Associated evidence and upload checklist:
 | Photographs of the earlier quarter-ring prototypes with bands installed | Figure 7: paired anchors, moving anchor, routing, and observed fit. Retain the actual photo filenames and tested CAD revision. |
 | Matching `Four_Trials_One_Bed.stl` and `Four_Trials_Flat_Editable.step` | Printable and editable geometry for the earlier trials described in this entry. |
 | `Team41_UI_RevC_KiCad.zip` | Editable UI project, including schematic, PCB, project settings, and custom libraries. |
-| `Schematic_Preview.png` and `PCB_Top.png` | Figure 8a–b: UI circuit and board layout. |
-| `Team41_UI_RevC_Gerbers.zip` | Submitted fabrication package, including plated and nonplated drill files. |
 | `DRC_Report.txt`, `BOM.csv`, and `Pinout.csv` | Recorded board checks, component/reference list, and connector mapping. |
-| October 29 batch submission confirmation | Evidence of the completed fabrication submission. |
-| Photographs of collected PCBs and matching stencils | Figure 9: delivery and batch/revision identification. |
-| Photographs of the delivered load cells, HX711, and assembly wiring | Figure 10: sensor geometry and measurement-chain assembly. |
-| `BoardConfig.h` and the component-to-header connection chart | GPIO assignments and power/signal mapping used during integration. |
 
 The proposed software sequence and physical calibration checks will be documented with their actual run dates, sketch revisions, test masses, raw readings, and observed results when performed. Supporting sources include the attached project schematics, PCB exports, firmware files, component datasheets, and the dated photographs described above.
