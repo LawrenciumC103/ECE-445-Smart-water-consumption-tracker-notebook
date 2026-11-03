@@ -1,0 +1,48 @@
+Reference,Value,Footprint,Population,Source
+J1,FEMALE SOCKET 1x20 / CUSTOM ESP32 V1,Team41CarrierB:PinSocket_1x20_P2.54mm_Vertical,Fit if its sensor section is used,Lab female PPPC041LFBN-RC Cab1 Drawer9: 5 x 4-position per row; trial-fit housing ends
+J2,FEMALE SOCKET 1x20 / CUSTOM ESP32 V1,Team41CarrierB:PinSocket_1x20_P2.54mm_Vertical,Fit if its sensor section is used,Lab female PPPC041LFBN-RC Cab1 Drawer9: 5 x 4-position per row; trial-fit housing ends
+J3,BRIDGE E+ E- A+ A- SHIELD,Team41CarrierB:PinHeader_1x05_P2.54mm_Vertical,Fit if its sensor section is used,"Optional plain2.54mm male header, stock unverified; lab insulated wire can solder directly. Catalog KK/shrouded parts are not assumed to fit."
+J4,HX SERVICE G V DT CK,Team41CarrierB:PinHeader_1x04_P2.54mm_Vertical,Optional,"Optional plain2.54mm male header, stock unverified; lab insulated wire can solder directly. Catalog KK/shrouded parts are not assumed to fit."
+U1,HX711,Team41CarrierB:SOIC-16_3.9x9.9mm_P1.27mm,Fit if its sensor section is used,Existing loose HX711 or healthy SOP16 donor; remaining quantity must be counted
+C1,100nF,Team41CarrierB:C_0603_1608Metric,Fit if its sensor section is used,eShop SMD item3
+C2,100nF,Team41CarrierB:C_0603_1608Metric,Fit if its sensor section is used,eShop SMD item3
+C3,10uF,Team41CarrierB:C_1206_3216Metric,Fit if its sensor section is used,eShop SMD item23
+R1,150,Team41CarrierB:R_0603_1608Metric,Fit if its sensor section is used,eShop SMD item66
+R2,150,Team41CarrierB:R_0603_1608Metric,Fit if its sensor section is used,eShop SMD item66
+C4,100nF,Team41CarrierB:C_0603_1608Metric,Fit if its sensor section is used,eShop SMD item3
+JP2,HX ISOLATE PWR DT CK,Team41CarrierB:PinHeader_2x03_P2.54mm_Vertical,Fit if its sensor section is used,Preferred: plain 2.54mm pin strips + Cab1 Drawer5 900590009 shunts; unshrouded strip stock unverified. In-house fallback: short removable soldered wire links.
+U2,ADXL345BCCZ,Team41CarrierB:ADXL34x_ADI_LGA14,Fit if its sensor section is used,Existing AOICRIE/GY291 donor ADXL345; hot-air salvage and inspect LGA14
+C5,1uF,Team41CarrierB:C_0603_1608Metric,Fit if its sensor section is used,eShop SMD item5
+C6,100nF,Team41CarrierB:C_0603_1608Metric,Fit if its sensor section is used,eShop SMD item3
+C7,100nF,Team41CarrierB:C_0603_1608Metric,Fit if its sensor section is used,eShop SMD item3
+R3,4.7k,Team41CarrierB:R_0603_1608Metric,Optional,eShop SMD item74; optional if purchased OLED already has pullups
+R4,4.7k,Team41CarrierB:R_0603_1608Metric,Optional,eShop SMD item74; optional OLED pullup
+R12,4.7k,Team41CarrierB:R_0603_1608Metric,Fit if its sensor section is used,eShop SMD item74; FIT for dedicated bus
+R13,4.7k,Team41CarrierB:R_0603_1608Metric,Fit if its sensor section is used,eShop SMD item74; FIT for dedicated bus
+J5,ACC SERVICE G V DA CL I1 I2,Team41CarrierB:PinHeader_1x06_P2.54mm_Vertical,Optional,"Optional plain2.54mm male header, stock unverified; lab insulated wire can solder directly. Catalog KK/shrouded parts are not assumed to fit."
+JP3,ACC ISOLATE PWR DA CL,Team41CarrierB:PinHeader_2x03_P2.54mm_Vertical,Fit if its sensor section is used,Preferred: plain 2.54mm pin strips + Cab1 Drawer5 900590009 shunts; unshrouded strip stock unverified. In-house fallback: short removable soldered wire links.
+J6,OLED GND 3V3 SCL SDA,Team41CarrierB:PinSocket_1x04_P2.54mm_Vertical,Fit if its sensor section is used,Lab female PPPC041LFBN-RC Cab1 Drawer9; UCT-602602 OLED is reused
+SW1,PTS645SL43SMTR92 LFS,Team41CarrierB:SW_SPST_PTS645,Fit if its sensor section is used,"eShop SMD item113; CKN10880TR-ND; SMT gull-wing, not THT TE button"
+R5,10k,Team41CarrierB:R_0603_1608Metric,Fit if its sensor section is used,eShop SMD item75
+SW2,PTS645SL43SMTR92 LFS,Team41CarrierB:SW_SPST_PTS645,Fit if its sensor section is used,"eShop SMD item113; CKN10880TR-ND; SMT gull-wing, not THT TE button"
+R6,10k,Team41CarrierB:R_0603_1608Metric,Fit if its sensor section is used,eShop SMD item75
+SW3,PTS645SL43SMTR92 LFS,Team41CarrierB:SW_SPST_PTS645,Fit if its sensor section is used,"eShop SMD item113; CKN10880TR-ND; SMT gull-wing, not THT TE button"
+R7,10k,Team41CarrierB:R_0603_1608Metric,Fit if its sensor section is used,eShop SMD item75
+D1,GREEN LTST-C171GKT,Team41CarrierB:LED_0805_2012Metric,Fit if its sensor section is used,eShop SMD item45 GREEN 0805
+R8,330,Team41CarrierB:R_0603_1608Metric,Fit if its sensor section is used,eShop SMD item70
+D2,RED LTST-C150CKT,Team41CarrierB:LED_1206_3216Metric,Fit if its sensor section is used,eShop SMD item46 RED 1206
+R9,330,Team41CarrierB:R_0603_1608Metric,Fit if its sensor section is used,eShop SMD item70
+JP4,UI ISOLATE,Team41CarrierB:PinHeader_2x09_P2.54mm_Vertical,Fit if its sensor section is used,Preferred: plain 2.54mm pin strips + Cab1 Drawer5 900590009 shunts; unshrouded strip stock unverified. In-house fallback: short removable soldered wire links.
+J11,UI SERVICE G V DA CL B1 B2 B3 GN RD BZ,Team41CarrierB:PinHeader_1x10_P2.54mm_Vertical,Optional,"Optional plain2.54mm male header, stock unverified; lab insulated wire can solder directly. Catalog KK/shrouded parts are not assumed to fit."
+BZ1,CEM1203(42) DNP,Team41CarrierB:CEM1203_P6.5mm,Optional,"Self-service Cab2 Drawer3 Inventory200; 12mm body, 6.5mm lead pitch"
+Q1,SS8050-G DNP,Team41CarrierB:SOT-23,Optional,eShop SMD item115; B1 E2 C3
+R10,249 DNP,Team41CarrierB:R_0603_1608Metric,Optional,eShop SMD item69 249ohm 1%; safe alternative to 220ohm
+R11,10k DNP,Team41CarrierB:R_0603_1608Metric,Optional,eShop SMD item75
+D3,BAT54SLT1G DNP,Team41CarrierB:SOT-23,Optional,eShop SMD item36; A1 to switched return; K1/A2 pin3 and K2 pin2 to sounder3V3
+J7,SOUNDER ALTERNATIVE,Team41CarrierB:PinHeader_1x02_P2.54mm_Vertical,Optional,"Optional plain2.54mm male header, stock unverified; lab insulated wire can solder directly. Catalog KK/shrouded parts are not assumed to fit."
+C8,10uF DNP,Team41CarrierB:C_1206_3216Metric,Optional,eShop SMD item23
+JP5,BUZZ ISOLATE,Team41CarrierB:PinHeader_2x02_P2.54mm_Vertical,Fit if its sensor section is used,Preferred: plain 2.54mm pin strips + Cab1 Drawer5 900590009 shunts; unshrouded strip stock unverified. In-house fallback: short removable soldered wire links.
+J8,EXTERNAL REGULATED 3V3,Team41CarrierB:PinHeader_1x02_P2.54mm_Vertical,Fit if its sensor section is used,"Optional plain2.54mm male header, stock unverified; lab insulated wire can solder directly. Catalog KK/shrouded parts are not assumed to fit."
+JP1,EXT LINK - OPEN FOR USB,Team41CarrierB:PinHeader_1x02_P2.54mm_Vertical,Fit if its sensor section is used,"Optional plain2.54mm male header, stock unverified; lab insulated wire can solder directly. Catalog KK/shrouded parts are not assumed to fit."
+J9,RESET EN GND,Team41CarrierB:PinHeader_1x02_P2.54mm_Vertical,Fit if its sensor section is used,"Optional plain2.54mm male header, stock unverified; lab insulated wire can solder directly. Catalog KK/shrouded parts are not assumed to fit."
+J10,BOOT0 GND,Team41CarrierB:PinHeader_1x02_P2.54mm_Vertical,Fit if its sensor section is used,"Optional plain2.54mm male header, stock unverified; lab insulated wire can solder directly. Catalog KK/shrouded parts are not assumed to fit."
