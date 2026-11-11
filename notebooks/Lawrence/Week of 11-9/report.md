@@ -56,7 +56,5 @@ This week's hands-on focus was soldering and refining the CAD. I worked on the m
 
 | Attach | What it documents |
 | --- | --- |
-| Batch 5 native KiCad project matching the submission | The .kicad_sch, .kicad_pro, and .kicad_pcb files together with their local symbols, footprints, and library tables. Add Schematic.pdf for quick review. |
-| Firmware_Carrier folder | Complete carrier sketch and archived host checks. Keep it separately labeled from the previously archived V16 breadboard sketch. |
+| Batch 5 native KiCad project n | The .kicad_sch, .kicad_pro, and .kicad_pcb files together with their local symbols, footprints, and library tables. Add Schematic.pdf for quick review. |
 | Midpoint snapshots and representative stills | Working fixture, controller, power board, and OLED response. The timestamped scale and OLED stills support the two static comparisons above. |
-| modified, more portable CAD export | Add the compact CAD revision, close-up solder photos, calibration fit and removal log, and charging/source-transition results once each is recorded. |
