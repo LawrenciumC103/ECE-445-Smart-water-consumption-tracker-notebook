@@ -76,7 +76,7 @@ The remaining combined-system work was to finish inspecting the populated sectio
 
 We attended the mock demonstration and the mock presentation. We received feedback on how to explain our development process and organize the presentation for the final demonstration. We used that feedback to refine how we described the system, the work leading to the current prototype, and the evidence supporting our results.
 
-## Files attached and evidence still to upload
+## Files attached and evidences
 
 | Material | Notebook attachment or remaining evidence |
 | --- | --- |
