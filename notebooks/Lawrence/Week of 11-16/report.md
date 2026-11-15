@@ -9,7 +9,7 @@ This week I continued soldering the standalone V4 UI board while Shenyuan worked
 
 I carried the outstanding peripheral assembly and integration work forward from the previous entry. The custom HX711 assembly and the transition from the accelerometer breakout remained part of that work. I treated each module as a separate bring-up step so that a soldering or wiring problem could be located before combining the boards. The working breadboard setup continued to give us a comparison for the new hardware.
 
-For my UI board, the useful next evidence was a clear solder-side photograph and a record of the button and OLED checks. Shenyuan's corresponding evidence was the populated power board and its supply and charging measurements. I kept the two responsibilities separate in the assembly record.
+We also attended mock demo (monday w/ TA) and mock presentation and recieved feedback on how to better structure our deliverables.
 
 ## Longer settling window in the firmware
 
